@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Meet App Opener",
+  "version": "1.0.0",
+  "description": "Opens Google Meet meeting links in the installed Google Meet app, keeping the meeting code.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAmIyfApKKs/+UzTzQ/aBYzn+sOfM/atn8+QSafTNsCpoMZngUjdvMa1ErE7Fxuhm5Mc8lGcJxJaTLTbFgIXcnNNhT0/KPzziR7sWeIlDU+BIKLp4YpWMiDIX1hcc30RrtXDSZYlBZze9zgoyr8h4CAo1TmZRIZffG9sbSCvCPSARrCnNz7+XDKT/HAfWRpnSLizt11b69HFjkIYmwYZk1keTIYUnXWAS3mUHLwZI8/x1sx2ifgi8Zm+Aw1GAPHPfVm+49nbdITflzyhcIZTM5usSYilnk5cP+YyZ2xUembZwblHNE1siCK5lc4JHbet4WkhBcJjXK6+hgiZZNH+yzQQIDAQAB",
+  "permissions": ["webNavigation", "tabs", "nativeMessaging", "storage"],
+  "host_permissions": ["https://meet.google.com/*"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "Meet App Opener: ON (click to toggle)" }
+}
